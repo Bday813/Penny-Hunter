@@ -1,0 +1,16 @@
+{
+  "name": "Penny Bandits",
+  "short_name": "PennyBandits",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#5A38E0",
+  "theme_color": "#5A38E0",
+  "icons": [
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
